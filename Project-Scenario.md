@@ -33,12 +33,12 @@ George added the following points
 * Each Manager should only be able to view Lawyers belonging to their regional office
 * Each Manager should only be able to run reports against Lawyers and Clients belonging to their regional office
 * A user level above Manager is required which will allow executives to run reports across all regional offices
-* The IT department is already busy and would therefore prefer if the solution was delivered via a Cloud hosting solution that was scalable without the need for further development.
+* The IT department is already busy and would therefore prefer if the solution was delivered via a Cloud hosting solution that was scalable without the need for further development
 * All users should be able to reset their password without the assistance of the IT department
 * The application should be viewable to Sue and George within a UAT environment ahead of deployment to production
 * The application should have an administration area where System Administrators can manage Users and Clients and any appropriate configuration settings.
-* The company has an automated process when a Lawyer joins or leaves the company which will either grant or revoke access to the companies applications. Therefore he has requested we supply him with an API to add and remove application users.
-* Best practices in relation to security should be employed by application.
+* The company has an automated process when a Lawyer joins or leaves the company which will either grant or revoke access to the companies applications. Therefore he has requested we supply him with an API to add and remove application users
+* Best practices in relation to security should be employed by application
 
 ## Minimum Viable Product
 
