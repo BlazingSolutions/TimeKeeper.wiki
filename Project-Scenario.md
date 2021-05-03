@@ -40,13 +40,10 @@ George added the following points
 * The application should have an administration area where System Administrators can manage Users and Clients and any appropriate configuration settings.
 * Best practices in relation to security should be employed by application.
 
-The above covers what is deemed the minimum viable product for the first phase of the project however both Sue and George have ideas for functionality in future phases and a high level product road map can be found below.
-
-## Roadmap
+## Minimum Viable Product
 
 * Lawyer Portal
 * - Time Log Entry
-* - Expenses
 * System Administration Portal
 * - User Management
 * - Client Management
@@ -54,12 +51,19 @@ The above covers what is deemed the minimum viable product for the first phase o
 * Manager Portal
 * - Time Log Approval
 * - Reporting
-* - Estimates
-* - Invoices
 * Executive Portal
 * - Reporting
+
+## Roadmap for Future Phases
+
+* Lawyer Portal
+* - Expenses
+* Manager Portal
+* - Estimates
+* - Invoices
 * Client Portal
 * - Reporting
+* Mobile Application
 
 ## Next Steps
 
