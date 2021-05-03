@@ -56,7 +56,7 @@ The above covers what is deemed the minimum viable product for the first phase o
 * - Reporting
 * - Estimates
 * - Invoices
-* Exectuive Portal
+* Executive Portal
 * - Reporting
 * Client Portal
 * - Reporting
