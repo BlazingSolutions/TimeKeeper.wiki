@@ -2,7 +2,7 @@
 
 Our CEO, Jon, a world famous software architect has established a new software company by the name of Blazing Saddles.
 
-The company will specialise in delivering first class software utilising the [Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor) framework from Microsoft.
+The company will specialise in delivering first class software solutions utilising the [Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor) framework from Microsoft.
 
 The company has hired a number of talented developers and will operate 100% remotely with staff located across the world.
 
